@@ -84,6 +84,7 @@ Each solution uses the standard optimal approach for its problem rather than a b
 | [0130-surrounded-regions](https://github.com/tejaspatil1936/Leetcode/tree/master/0130-surrounded-regions) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/tejaspatil1936/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/tejaspatil1936/Leetcode/tree/master/0162-find-peak-element) |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -95,6 +96,7 @@ Each solution uses the standard optimal approach for its problem rather than a b
 | [0126-word-ladder-ii](https://github.com/tejaspatil1936/Leetcode/tree/master/0126-word-ladder-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/tejaspatil1936/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0166-fraction-to-recurring-decimal](https://github.com/tejaspatil1936/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -170,6 +172,7 @@ Each solution uses the standard optimal approach for its problem rather than a b
 | ------- |
 | [0049-group-anagrams](https://github.com/tejaspatil1936/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/tejaspatil1936/Leetcode/tree/master/0075-sort-colors) |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
 | ------- |
@@ -267,6 +270,7 @@ Each solution uses the standard optimal approach for its problem rather than a b
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tejaspatil1936/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/tejaspatil1936/Leetcode/tree/master/0053-maximum-subarray) |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -299,4 +303,20 @@ Each solution uses the standard optimal approach for its problem rather than a b
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/tejaspatil1936/Leetcode/tree/master/0075-sort-colors) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/tejaspatil1936/Leetcode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
